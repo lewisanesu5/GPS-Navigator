@@ -1,0 +1,7 @@
+Flask>=3.0.0
+networkx>=3.2
+matplotlib>=3.8
+requests>=2.32
+folium>=0.15
+gunicorn>=21.2.0
+python-dotenv>=1.0.0

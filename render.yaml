@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: lewis-navigator
+    runtime: python
+    pythonVersion: 3.13
+    startCommand: python web_frontend.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13
+      - key: PORT
+        value: 5000
+      - key: FLASK_ENV
+        value: production
+    routes:
+      - path: /
+        handlers:
+          - method: GET
+            destination: web
+      - path: /api/*
+        handlers:
+          - method: GET
+            destination: web
+          - method: POST
+            destination: web
